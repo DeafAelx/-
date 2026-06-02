@@ -14,7 +14,8 @@ https://clck.ru/3RPXug
 ## Я тестировал API "Яндекс.Прилавка" с помощью Postman. Создал чек-лист и баг-репорт, а также разработал схему приложения. 
 https://clck.ru/3RPXvR
 
-## Я работал с базами данных и SQL, выполняя разнообразные задачи https://clck.ru/3RPXvr
+## Я работал с базами данных и SQL, выполняя разнообразные задачи 
+https://clck.ru/3RPXvr
 
 ## Разработал автотесты на Python/Pytest для API Яндекс.Прилавок
 https://github.com/DeafAelx/yandex_api_stand_tests
